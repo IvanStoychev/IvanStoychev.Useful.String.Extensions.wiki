@@ -8,8 +8,6 @@ This is a list of all methods in the "Replacer" class. The class isn't actually 
 
 ***
 
-<br/>
-
 ### Replace(string newString, params string[] oldStrings)
 _Introduced in version 1.3.0_
 
