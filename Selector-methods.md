@@ -19,6 +19,7 @@ _Introduced in version 1.0.0_
 <br/>Retrieves the substring starting from the first instance of the given _startString_ to the end of this instance.
 <br/>The _inclusive_ dictates whether the _startString_ is included in the returned substring.
 
+<br/>
 ### Substring(string startString, int length, bool inclusive)
 _Introduced in version 1.0.0_
 
