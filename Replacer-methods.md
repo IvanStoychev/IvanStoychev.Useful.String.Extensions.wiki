@@ -1,10 +1,28 @@
 This is a list of all methods in the "Replacer" class. The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
-
-* [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#Replace-bool-ignoreCase-string-newString-IEnumerablestring-oldStrings)
-* [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#Replace-bool-ignoreCase-string-newString-string-oldStrings)
+* [**Replace**(**string** newString, **params string[]** oldStrings)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-newstring-params-string-oldstrings)
+* [**Replace**(**IEnumerable\<string>** oldStrings, **string** newString)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replaceienumerable-oldstrings-string-newstring)
+* [**Replace**(**string[]** oldStrings, **string** newString)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-oldstrings-string-newstring)
+* [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replaceienumerablestring-oldstrings-string-newstring-bool-ignorecase)
+* [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-oldstrings-string-newstring-bool-ignorecase)
 
 ***
+
+### [Replace(string newString, params string[] oldStrings)](#ooooooooooooooooooooooooooo)
+_Introduced in version 1.3.0_
+
+<br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
+<br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", new string[] { "one", "two", "three", "four", "and", "etc" })`.
+
+### [Replace(IEnumerable<string> oldStrings, string newString)](#ooooooooooooooooooooooooooo)
+_Introduced in version 1.3.0_
+
+<br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_. Case sensetive.
+
+### [Replace(string[] oldStrings, string newString)](#ooooooooooooooooooooooooooo)
+_Introduced in version 1.3.0_
+
+<br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
 
 ### [Replace(IEnumerable\<string> oldStrings, string newString, bool ignoreCase)](#Replace-bool-ignoreCase-string-newString-IEnumerablestring-oldStrings)
 _Introduced in version 1.3.0_
