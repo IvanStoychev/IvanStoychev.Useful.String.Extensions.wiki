@@ -18,8 +18,11 @@ This is a list of all methods in the "Remover" class.
 ***
 
 ### [Remove(IEnumerable\<string> removeStrings)](#Remove-IEnumerable\<string>-removeStrings)
-Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string.
+Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case.
 
 ### [Remove(params string[] removeStrings)](#Remove-params-string[]-removeStrings)
-Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string.
+Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string considering case.
+<br/>_removeStrings_ is specified by the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove(new string[] { "one", "two", "three", "four", "and", "etc" })
 
+### [Remove(bool ignoreCase, IEnumerable<string> removeStrings)](#Remove-bool-ignoreCase-IEnumerable\<string>-removeStrings)
+Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
