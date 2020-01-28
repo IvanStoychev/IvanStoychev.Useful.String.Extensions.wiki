@@ -12,17 +12,44 @@ The class isn't actually accessible from the NuGet package but it is used to log
 
 ***
 
-### KeepOnlyNumbers()
-_Introduced in version 1.0.0_
+### Contains(IEnumerable<string> keywords)
+_Introduced in version 1.1.0_
 
-<br/>Removes any non-numerical characters from the string. The method uses the `[^\d]` regular expression to decide which characters aren't numbers.
+<br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string.
 
-### KeepOnlySpecialCharacters()
-_Introduced in version 1.0.0_
+### Contains(params string[] keywords)
+_Introduced in version 1.1.0_
 
-<br/>Removes any non-special characters from the string. The method uses the \![char.IsLetterOrDigit()](https://docs.microsoft.com/en-us/dotnet/api/system.char.isletterordigit?view=netcore-3.0) method to decide which characters to remove.
+<br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string.
+<br/>_keywords_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains(new string[] { "one", "two", "three", "four", "and", "etc" })`
 
-### KeepOnlyLetters()
-_Introduced in version 1.0.0_
+### Contains(IEnumerable<char> keychars)
+_Introduced in version 1.1.0_
 
-<br/>Removes any characters that are not letters from the string. The method uses the `[^a-zA-Z]` regular expression to decide which characters to remove.
+<br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
+
+### Contains(params char[] keychars)
+_Introduced in version 1.1.0_
+
+<br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
+<br/>_keychars_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains(new char[] { 'o', 't', 'e', 'r', 'd', 'c' })`
+
+### Contains(StringComparison comparison, IEnumerable<string> keywords)
+_Introduced in version 1.1.0_
+
+<br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string, using the specified comparison rules.
+
+### Contains(StringComparison comparison, params string[] keywords)
+_Introduced in version 1.1.0_
+
+<br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string, using the specified comparison rules.
+
+### Contains(StringComparison comparison, IEnumerable<char> keychars)
+_Introduced in version 1.1.0_
+
+<br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
+
+### Contains(StringComparison comparison, params char[] keychars)
+_Introduced in version 1.1.0_
+
+<br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string, using the specified comparison rules.
