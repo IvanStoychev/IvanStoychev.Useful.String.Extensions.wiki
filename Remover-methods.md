@@ -17,7 +17,7 @@ This is a list of all methods in the "Remover" class.
 
 ***
 
-### [Remove(IEnumerable\<string> removeStrings)](#Remove-IEnumerable\<string>-removeStrings)
+### [Remove(IEnumerable\<string> removeStrings)]
 _Introduced in version 1.1.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case.
