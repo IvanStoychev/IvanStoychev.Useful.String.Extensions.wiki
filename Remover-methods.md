@@ -41,19 +41,31 @@ Removes any characters that are not a letter or a digit from the string. The met
 Removes any letters from the string. The method uses the `[A-Za-z]` regular expression to decide which character is a letter.
 
 ### [TrimStart(string trimString)](#TrimStart-string-trimString)
-Removes the specified _trimString_ from the start of the current string, case sensetive.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the start of the current string, case sensetive.
 
 ### [TrimStart(string trimString, StringComparison stringComparison)](#TrimStart-string-trimString-StringComparison-stringComparison)
-Removes the specified _trimString_ from the start of the current string, using the specified _stringComparison_ options.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the start of the current string, using the specified _stringComparison_ options.
 
 ### [TrimStart(string trimString, bool ignoreCase, CultureInfo culture)](#TrimStart-string-trimString-bool-ignoreCase-CultureInfo-culture)
-Removes the specified _trimString_ from the start of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the start of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
 
 ### [TrimEnd(string trimString)](#TrimEnd-string-trimString)
-Removes the specified _trimString_ from the end of the current string, case sensetive.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the end of the current string, case sensetive.
 
 ### [TrimEnd(string trimString, StringComparison stringComparison)](#TrimEnd-string-trimString-StringComparison-stringComparison)
-Removes the specified _trimString_ from the end of the current string, using the specified _stringComparison_ options.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the end of the current string, using the specified _stringComparison_ options.
 
 ### [TrimEnd(string trimString, bool ignoreCase, CultureInfo culture)](#TrimEnd-string-trimString-bool-ignoreCase-CultureInfo-culture)
-Removes the specified _trimString_ from the end of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
+_Introduced in version 1.2.0_
+
+<br/>Removes the specified _trimString_ from the end of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
