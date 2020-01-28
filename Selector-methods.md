@@ -7,11 +7,15 @@ The class isn't actually accessible from the NuGet package but it is used to log
 
 ***
 
+<br/>
+
 ### Substring(string startString, string endString, StringInclusionOptions stringInclusionOptions)
 _Introduced in version 1.0.0_
 
 <br/>Retrieves a substring located between the first instance of the given _startString_ and the first instance of the given _endString_.
 <br/>The _stringInclusionOptions_ parameter dictates which of the _startString_ and _endString_ are included in the returned substring.
+
+<br/>
 
 ### Substring(string startString, bool inclusive)
 _Introduced in version 1.0.0_
@@ -20,6 +24,7 @@ _Introduced in version 1.0.0_
 <br/>The _inclusive_ dictates whether the _startString_ is included in the returned substring.
 
 <br/>
+
 ### Substring(string startString, int length, bool inclusive)
 _Introduced in version 1.0.0_
 
