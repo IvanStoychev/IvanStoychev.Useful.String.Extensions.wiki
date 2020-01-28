@@ -1,14 +1,14 @@
 This is a list of all methods in the "Comparer" class.
 The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
-* [**Contains**(**IEnumerable<string>** _keywords_)](ooooooooooooooooooooooooo)
-* [**Contains**(**params string[]** _keywords_)](ooooooooooooooooooooooooo)
-* [**Contains**(**IEnumerable<char>** _keychars_)](ooooooooooooooooooooooooo)
-* [**Contains**(**params char[]** _keychars_)](ooooooooooooooooooooooooo)
-* [**Contains**(**StringComparison** _comparison_, **IEnumerable<string>** _keywords_)](ooooooooooooooooooooooooo)
-* [**Contains**(**StringComparison** _comparison_, **params string[]** _keywords_)](ooooooooooooooooooooooooo)
-* [**Contains**(**StringComparison** _comparison_, **IEnumerable<char>** _keychars_)](ooooooooooooooooooooooooo)
-* [**Contains**(**StringComparison** _comparison_, **params char[]** _keychars_)](ooooooooooooooooooooooooo)
+* [**Contains**(**IEnumerable<string>** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsienumerable-keywords)
+* [**Contains**(**params string[]** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsparams-string-keywords)
+* [**Contains**(**IEnumerable<char>** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsienumerable-keychars)
+* [**Contains**(**params char[]** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsparams-char-keychars)
+* [**Contains**(**StringComparison** _comparison_, **IEnumerable<string>** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-ienumerable-keywords)
+* [**Contains**(**StringComparison** _comparison_, **params string[]** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-params-string-keywords)
+* [**Contains**(**StringComparison** _comparison_, **IEnumerable<char>** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-ienumerable-keychars)
+* [**Contains**(**StringComparison** _comparison_, **params char[]** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-params-char-keychars)
 
 ***
 
