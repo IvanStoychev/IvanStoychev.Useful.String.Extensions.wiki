@@ -2,7 +2,7 @@ This is a list of all methods in the "Remover" class.
 <br/>The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organizing them.
 
 * [**Remove**(**IEnumerable\<string>** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#removeienumerablestring-removestrings)
-* [**Remove**(**params string[]** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#Remove-params-string[]-removeStrings)
+* [**Remove**(**params string[]** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#removeparams-string-removestrings)
 * [**Remove**(**bool** _ignoreCase_, **IEnumerable\<string>** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#Remove-bool-ignoreCase-IEnumerable<string>-removeStrings)
 * [**Remove**(**bool** _ignoreCase_, **params string[]** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#Remove-bool-ignoreCase-params-string[]-removeStrings)
 * [**RemoveNumbers**()](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#RemoveNumbers)
