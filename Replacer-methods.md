@@ -1,8 +1,8 @@
 This is a list of all methods in the "Replacer" class. The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
-* [**Replace**(**string** newString, **params string[]** oldStrings)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-newstring-params-string-oldstrings)
-* [**Replace**(**IEnumerable\<string>** oldStrings, **string** newString)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replaceienumerable-oldstrings-string-newstring)
-* [**Replace**(**string[]** oldStrings, **string** newString)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-oldstrings-string-newstring)
+* [**Replace**(**string** _newString_, **params string[]** _oldStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-newstring-params-string-oldstrings)
+* [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replaceienumerable-oldstrings-string-newstring)
+* [**Replace**(**string[]** _oldStrings_, **string** _newString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-oldstrings-string-newstring)
 * [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replaceienumerablestring-oldstrings-string-newstring-bool-ignorecase)
 * [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods/#replacestring-oldstrings-string-newstring-bool-ignorecase)
 
