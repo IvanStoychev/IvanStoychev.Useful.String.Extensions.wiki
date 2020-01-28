@@ -1,5 +1,5 @@
 This is a list of all methods in the "Remover" class.
-<br/>The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organizing them.
+<br/>The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
 * [**Remove**(**IEnumerable\<string>** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#removeienumerablestring-removestrings)
 * [**Remove**(**params string[]** _removeStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#removeparams-string-removestrings)
