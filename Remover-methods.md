@@ -40,7 +40,7 @@ Removes any characters that are not a letter or a digit from the string. The met
 ### [RemoveLetters()](#RemoveLetters)
 Removes any letters from the string. The method uses the `[A-Za-z]` regular expression to decide which character is a letter.
 
-### [TrimStart(string trimString)](#TrimStart-string-trimString]
+### [TrimStart(string trimString)](#TrimStart-string-trimString)
 Removes the specified _trimString_ from the start of the current string, case sensetive.
 
 ### [TrimStart(string trimString, StringComparison stringComparison)](#TrimStart-string-trimString-StringComparison-stringComparison)
