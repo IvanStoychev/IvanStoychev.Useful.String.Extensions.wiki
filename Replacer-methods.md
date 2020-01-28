@@ -8,28 +8,28 @@ This is a list of all methods in the "Replacer" class. The class isn't actually 
 
 ***
 
-### [Replace(string newString, params string[] oldStrings)](#ooooooooooooooooooooooooooo)
+### Replace(string newString, params string[] oldStrings)
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
 <br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", new string[] { "one", "two", "three", "four", "and", "etc" })`.
 
-### [Replace(IEnumerable<string> oldStrings, string newString)](#ooooooooooooooooooooooooooo)
+### Replace(IEnumerable<string> oldStrings, string newString)
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_. Case sensetive.
 
-### [Replace(string[] oldStrings, string newString)](#ooooooooooooooooooooooooooo)
+### Replace(string[] oldStrings, string newString)
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
 
-### [Replace(IEnumerable\<string> oldStrings, string newString, bool ignoreCase)](#Replace-bool-ignoreCase-string-newString-IEnumerablestring-oldStrings)
+### Replace(IEnumerable\<string> oldStrings, string newString, bool ignoreCase)
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_, considering case if _ignoreCase_ is false.
 
-### [Replace(string[] oldStrings, string newString, bool ignoreCase)](#Replace-bool-ignoreCase-string-newString-string-oldStrings)
+### Replace(string[] oldStrings, string newString, bool ignoreCase)
 _Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_, considering case if _ignoreCase_ is false.
