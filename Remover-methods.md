@@ -24,7 +24,7 @@ Iterates through all members of _removeStrings_ and replaces any instances in th
 Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string considering case.
 <br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove(new string[] { "one", "two", "three", "four", "and", "etc" })`
 
-### [Remove(bool ignoreCase, IEnumerable<string> removeStrings)](#Remove-bool-ignoreCase-IEnumerable\<string>-removeStrings)
+### [Remove(bool ignoreCase, IEnumerable\<string> removeStrings)](#Remove-bool-ignoreCase-IEnumerable\<string>-removeStrings)
 Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
 
 ### [Remove(bool ignoreCase, params string[] removeStrings)](#Remove-bool-ignoreCase-params-string[]-removeStrings)
