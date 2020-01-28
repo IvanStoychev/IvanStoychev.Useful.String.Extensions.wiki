@@ -8,12 +8,12 @@ This is a list of all methods in the "Remover" class.
 * [**RemoveNumbers**()](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#RemoveNumbers)
 * [**RemoveSpecialCharacters**()](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#RemoveSpecialCharacters)
 * [**RemoveLetters**()](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#RemoveLetters)
-* [**TrimStart**(**string** _trimString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
-* [**TrimStart**(**string** _trimString_, **StringComparison** _stringComparison_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
-* [**TrimStart**(**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
-* [**TrimEnd**(**string** _trimString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
-* [**TrimEnd**(**string** _trimString_, **StringComparison** _stringComparison_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
-* [**TrimEnd**(**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods/LIIIIIIIIIIIIIIIIIIIIINK)
+* [**TrimStart**(**string** _trimString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimStart-string-trimString)
+* [**TrimStart**(**string** _trimString_, **StringComparison** _stringComparison_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimStart-string-trimString-StringComparison-stringComparison)
+* [**TrimStart**(**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimStart-string-trimString-bool-ignoreCase-CultureInfo-culture)
+* [**TrimEnd**(**string** _trimString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimEnd-string-trimString)
+* [**TrimEnd**(**string** _trimString_, **StringComparison** _stringComparison_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimEnd-string-trimString-StringComparison-stringComparison)
+* [**TrimEnd**(**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Remover-methods#TrimEnd-string-trimString-bool-ignoreCase-CultureInfo-culture)
 
 ***
 
