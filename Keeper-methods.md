@@ -7,17 +7,17 @@ The class isn't actually accessible from the NuGet package but it is used to log
 
 ***
 
-### [KeepOnlyNumbers()](#KeepOnlyNumbers)
+### KeepOnlyNumbers()
 _Introduced in version 1.0.0_
 
 <br/>Removes any non-numerical characters from the string. The method uses the `[^\d]` regular expression to decide which characters aren't numbers.
 
-### [KeepOnlySpecialCharacters()](#KeepOnlySpecialCharacters)
+### KeepOnlySpecialCharacters()
 _Introduced in version 1.0.0_
 
 <br/>Removes any non-special characters from the string. The method uses the \![char.IsLetterOrDigit()](https://docs.microsoft.com/en-us/dotnet/api/system.char.isletterordigit?view=netcore-3.0) method to decide which characters to remove.
 
-### [KeepOnlyLetters()](#KeepOnlyLetters)
+### KeepOnlyLetters()
 _Introduced in version 1.0.0_
 
 <br/>Removes any characters that are not letters from the string. The method uses the `[^a-zA-Z]` regular expression to decide which characters to remove.
