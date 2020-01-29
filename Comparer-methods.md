@@ -21,7 +21,7 @@ _Introduced in version 1.1.0_
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string.
-<br/>_keywords_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains(new string[] { "one", "two", "three", "four", "and", "etc" })`
+<br/>_keywords_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains("one", "two", "three", "four", "and", "etc")`
 
 ### Contains(IEnumerable<char> keychars)
 _Introduced in version 1.1.0_
@@ -32,7 +32,7 @@ _Introduced in version 1.1.0_
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
-<br/>_keychars_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains(new char[] { 'o', 't', 'e', 'r', 'd', 'c' })`
+<br/>_keychars_ is specified with the **params** keyword to make it easy to call this method with a variable number of characters, like so `Contains('o', 't', 'e', 'r', 'd', 'c')`
 
 ### Contains(StringComparison comparison, IEnumerable<string> keywords)
 _Introduced in version 1.1.0_
@@ -43,6 +43,7 @@ _Introduced in version 1.1.0_
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string, using the specified comparison rules.
+<br/>_keywords_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Contains(StringComparison.Ordinal, "one", "two", "three", "four", "and", "etc")`
 
 ### Contains(StringComparison comparison, IEnumerable<char> keychars)
 _Introduced in version 1.1.0_
@@ -53,3 +54,4 @@ _Introduced in version 1.1.0_
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string, using the specified comparison rules.
+<br/>_keychars_ is specified with the **params** keyword to make it easy to call this method with a variable number of characters, like so `Contains(StringComparison.Ordinal, 'o', 'q', 'w', 's', 'h', 'x')`
