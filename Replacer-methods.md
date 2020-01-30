@@ -14,7 +14,7 @@ _Introduced in version 1.3.0_
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
 <br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", "one", "two", "three", "four", "and", "etc")`.
 <br/>
-<br/>**Remark:** The order of the strings matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
+<br/>**Remark:** The order of the strings passed as the _oldStrings_ parameter matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
 
 <br/>
 
@@ -24,7 +24,7 @@ _Introduced in version 1.3.0_
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_, ignoring case if _ignoreCase_ is true.
 <br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", "one", "two", "three", "four", "and", "etc")`.
 <br/>
-<br/>**Remark:** The order of the strings matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
+<br/>**Remark:** The order of the strings passed as the _oldStrings_ parameter matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
 
 <br/>
 
@@ -52,4 +52,4 @@ _Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_, considering case if _ignoreCase_ is false.
 <br/>
-<br/>**Remark:** The order of the strings matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
+<br/>**Remark:** The order of the strings passed as the _oldStrings_ parameter matters, as the method foreaches over them. Thus, if given the original string "test dominus" and a _newString_ of "word" a parameter of `"st", "test"` will produce the result "teword dominus", while a parameter of `"test", "st"` will produce "word dominus".
