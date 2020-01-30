@@ -12,10 +12,14 @@ _Introduced in version 1.0.0_
 
 <br/>Removes any non-numerical characters from the string. The method uses the `[^\d]` regular expression to decide which characters aren't numbers.
 
+<br/>
+
 ### KeepOnlySpecialCharacters()
 _Introduced in version 1.0.0_
 
 <br/>Removes any non-special characters from the string. The method uses the \![char.IsLetterOrDigit()](https://docs.microsoft.com/en-us/dotnet/api/system.char.isletterordigit?view=netcore-3.0) method to decide which characters to remove.
+
+<br/>
 
 ### KeepOnlyLetters()
 _Introduced in version 1.0.0_
