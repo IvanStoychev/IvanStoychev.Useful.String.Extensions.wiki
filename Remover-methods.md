@@ -21,14 +21,18 @@ This is a list of all methods in the "Remover" class.
 _Introduced in version 1.1.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case.
+<br/>
+<br/>**Remark:** The order of the strings in the enumerable matters, as the method foreaches over them. Thus, if given the string "test dominus" an enumerable of `"st", "test"` will produce the result "te dominus", while an enumerable of `"test", "st"` will produce " dominus".
 
 <br/>
 
 ### Remove(params string[] removeStrings)
 _Introduced in version 1.0.0_
 
-<br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string considering case.
+<br/>Iterates through all _removeStrings_ strings and replaces any instances in the original string with the empty string, considering case.
 <br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`.
+<br/>
+<br/>**Remark:** The order of the strings matters, as the method foreaches over them. Thus, if given the string "test dominus" a parameter of `"st", "test"` will produce the result "te dominus", while a parameter of `"test", "st"` will produce " dominus".
 
 <br/>
 
@@ -36,6 +40,8 @@ _Introduced in version 1.0.0_
 _Introduced in version 1.1.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
+<br/>
+<br/>**Remark:** The order of the strings in the enumerable matters, as the method foreaches over them. Thus, if given the string "test dominus" an enumerable of `"st", "test"` will produce the result "te dominus", while an enumerable of `"test", "st"` will produce " dominus".
 
 <br/>
 
@@ -44,6 +50,8 @@ _Introduced in version 1.0.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
 <br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`.
+<br/>
+<br/>**Remark:** The order of the strings matters, as the method foreaches over them. Thus, if given the string "test dominus" a parameter of `"st", "test"` will produce the result "te dominus", while a parameter of `"test", "st"` will produce " dominus".
 
 <br/>
 
