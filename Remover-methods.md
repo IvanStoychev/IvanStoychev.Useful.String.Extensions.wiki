@@ -22,62 +22,86 @@ _Introduced in version 1.1.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case.
 
+<br/>
+
 ### Remove(params string[] removeStrings)
 _Introduced in version 1.0.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string considering case.
-<br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`
+<br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`.
+
+<br/>
 
 ### Remove(bool ignoreCase, IEnumerable\<string> removeStrings)
 _Introduced in version 1.1.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
 
+<br/>
+
 ### Remove(bool ignoreCase, params string[] removeStrings)
 _Introduced in version 1.0.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
-<br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`
+<br/>_removeStrings_ is specified with the **params** keyword to make it easy to call this method with a variable number of strings, like so `Remove("one", "two", "three", "four", "and", "etc")`.
+
+<br/>
 
 ### RemoveNumbers()
 _Introduced in version 1.0.0_
 
 <br/>Removes any digit characters from the string. The method uses the `\d-` regular expression to decide which character is a digit.
 
+<br/>
+
 ### RemoveSpecialCharacters()
 _Introduced in version 1.0.0_
 
 <br/>Removes any characters that are not a letter or a digit from the string. The method uses the `^0-9A-Za-z+` regular expression to decide which characters to remove.
+
+<br/>
 
 ### RemoveLetters()
 _Introduced in version 1.0.0_
 
 <br/>Removes any letters from the string. The method uses the `A-Za-z` regular expression to decide which character is a letter.
 
+<br/>
+
 ### TrimStart(string trimString)
 _Introduced in version 1.2.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, case sensetive.
+
+<br/>
 
 ### TrimStart(string trimString, StringComparison stringComparison)
 _Introduced in version 1.2.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, using the specified _stringComparison_ options.
 
+<br/>
+
 ### TrimStart(string trimString, bool ignoreCase, CultureInfo culture)
 _Introduced in version 1.2.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
+
+<br/>
 
 ### TrimEnd(string trimString)
 _Introduced in version 1.2.0_
 
 <br/>Removes the specified _trimString_ from the end of the current string, case sensetive.
 
+<br/>
+
 ### TrimEnd(string trimString, StringComparison stringComparison)
 _Introduced in version 1.2.0_
 
 <br/>Removes the specified _trimString_ from the end of the current string, using the specified _stringComparison_ options.
+
+<br/>
 
 ### TrimEnd(string trimString, bool ignoreCase, CultureInfo culture)
 _Introduced in version 1.2.0_
