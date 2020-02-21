@@ -1,6 +1,7 @@
 Welcome to the Useful.String.Extensions wiki!
 
-Here you will be able to find an index of all methods included in the library and a short explanation of what they do.
+Here you will find an index of all methods included in the library and a short explanation of what they do.
+<br/>The methods are organized in the below classes for clarity, functionally this doesn't have an effect.
 
 * [Comparer methods](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods)
 * [Keeper methods](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Keeper-methods)
