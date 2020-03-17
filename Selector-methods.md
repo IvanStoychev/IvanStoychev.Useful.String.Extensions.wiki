@@ -2,7 +2,7 @@ This is a list of all methods in the "Selector" class.
 The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
 * [**Substring**(**string** _startString_, **string** _endString_, **StringInclusionOptions** _stringInclusionOptions_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Selector-methods#substringstring-startstring-string-endstring-stringinclusionoptions-stringinclusionoptions)
-* [**Substring**(**string** _startString_, **bool** _inclusive)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Selector-methods#substringstring-startstring-bool-inclusive)
+* [**Substring**(**string** _startString_, **bool** _inclusive_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Selector-methods#substringstring-startstring-bool-inclusive)
 * [**Substring**(**string** _startString_, **int** _length_, **bool** _inclusive_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Selector-methods#substringstring-startstring-int-length-bool-inclusive)
 
 ***
