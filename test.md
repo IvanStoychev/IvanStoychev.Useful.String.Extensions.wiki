@@ -1,4 +1,4 @@
-* [Substring (**string** _startString_)](#substringstringstartstring)
+* [Substring](#asd)
 * [Substring (**string** _startString_, **bool** _inclusive_)](#substring-string-startstring-bool-inclusive)
 * [Substring (**string** _startString_, **int** _length_, **bool** _inclusive_)](#substring-string-startstring-int-length-bool-inclusive)
 * [SubstringEnd (**string** _endString_)](#substringend-string-endstring)
@@ -50,7 +50,9 @@ _Introduced in version 1.5.0_
 
 <br/>
 
-### Substring (**string** _startString_, **string** _endString_, **StringInclusionOptions** _stringInclusionOptions_) <a name=substringstringstartstring/>
+<a name=asd/>
+
+### Substring (**string** _startString_, **string** _endString_, **StringInclusionOptions** _stringInclusionOptions_)
 _Introduced in version 1.5.0_
 
 <br/>Retrieves a substring from this instance that is located between the first instances of given start and end string.
