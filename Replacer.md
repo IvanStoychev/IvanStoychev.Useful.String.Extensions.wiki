@@ -4,7 +4,7 @@ This is a list of all methods in the "Replacer" class. The class isn't actually 
 * [Replace (**bool** _ignoreCase_, **string** _newString_, **params string[]** _oldStrings_)](#replace-bool-ignorecase-string-newstring-params-string-oldstrings)
 * [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_)](#replace-ienumerablestring-oldstrings-string-newstring)
 * [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](#replace-ienumerablestring-oldstrings-string-newstring-bool-ignorecase)
-* [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](#replace-string-oldStrings-string-newString-bool-ignoreCase)
+* [Replace (**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](#replace-string-oldStrings-string-newString-bool-ignoreCase)
 
 ***
 
