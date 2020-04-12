@@ -1,14 +1,14 @@
 This is a list of all methods in the "Replacer" class. The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
-* [**Replace**(**string** _newString_, **params string[]** _oldStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods#replacestring-newstring-params-string-oldstrings)
-* [**Replace**(**bool** _ignoreCase_, **string** _newString_, **params string[]** _oldStrings_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods#replacebool-ignorecase-string-newstring-params-string-oldstrings)
-* [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods#replaceienumerable-oldstrings-string-newstring)
-* [**Replace**(**IEnumerable\<string>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods#replaceienumerablestring-oldstrings-string-newstring-bool-ignorecase)
-* [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Replacer-methods#replacestring-oldstrings-string-newstring-bool-ignorecase)
+* [Replace (**string** _newString_, **params string[]** _oldStrings_)](#replace-string-newstring-params-string-oldstrings)
+* [Replace (**bool** _ignoreCase_, **string** _newString_, **params string[]** _oldStrings_)](#replace-bool-ignorecase-string-newstring-params-string-oldstrings)
+* [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_)](#replace-ienumerablestring-oldstrings-string-newstring)
+* [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](#replace-ienumerablestring-oldstrings-string-newstring-bool-ignorecase)
+* [**Replace**(**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](#replace-string-oldStrings-string-newString-bool-ignoreCase)
 
 ***
 
-### Replace(string newString, params string[] oldStrings)
+### Replace (**string** _newString_, **params string[]** _oldStrings_) <a name="replace-string-newstring-params-string-oldstrings"/>
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
@@ -18,7 +18,7 @@ _Introduced in version 1.3.0_
 
 <br/>
 
-### Replace(bool ignoreCase, string newString, params string[] oldStrings)
+### Replace (**bool** _ignoreCase_, **string** _newString_, **params string[]** _oldStrings_) <a name="replace-bool-ignorecase-string-newstring-params-string-oldstrings"/>
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_, ignoring case if _ignoreCase_ is true.
@@ -28,7 +28,7 @@ _Introduced in version 1.3.0_
 
 <br/>
 
-### Replace(IEnumerable\<string> oldStrings, string newString)
+### Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_) <a name="replace-ienumerablestring-oldstrings-string-newstring"/>
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_. Case sensetive.
@@ -37,7 +37,7 @@ _Introduced in version 1.3.0_
 
 <br/>
 
-### Replace(IEnumerable\<string> oldStrings, string newString, bool ignoreCase)
+### Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_) <a name="replace-ienumerablestring-oldstrings-string-newstring-bool-ignorecase"/>
 _Introduced in version 1.3.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_, considering case if _ignoreCase_ is false.
@@ -46,7 +46,7 @@ _Introduced in version 1.3.0_
 
 <br/>
 
-### Replace(string[] oldStrings, string newString, bool ignoreCase)
+### Replace (**string[]** _oldStrings_, **string** _newString_, **bool** _ignoreCase_) <a name="replace-string-oldStrings-string-newString-bool-ignoreCase"/>
 _Introduced in version 1.0.0_
 <br/>**Deprecated in version 1.3.0**
 
