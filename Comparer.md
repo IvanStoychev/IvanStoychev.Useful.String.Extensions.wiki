@@ -1,25 +1,25 @@
 This is a list of all methods in the "Comparer" class.
 The class isn't actually accessible from the NuGet package but it is used to logically separate methods for better organization.
 
-* [**Contains**(**IEnumerable<string>** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsienumerable-keywords)
-* [**Contains**(**params string[]** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsparams-string-keywords)
-* [**Contains**(**IEnumerable<char>** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsienumerable-keychars)
-* [**Contains**(**params char[]** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsparams-char-keychars)
-* [**Contains**(**StringComparison** _comparison_, **IEnumerable<string>** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-ienumerable-keywords)
-* [**Contains**(**StringComparison** _comparison_, **params string[]** _keywords_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-params-string-keywords)
-* [**Contains**(**StringComparison** _comparison_, **IEnumerable<char>** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-ienumerable-keychars)
-* [**Contains**(**StringComparison** _comparison_, **params char[]** _keychars_)](https://github.com/IvanStoychev/Useful.String.Extensions/wiki/Comparer-methods#containsstringcomparison-comparison-params-char-keychars)
+* [Contains (**IEnumerable\<string\>** _keywords_)](#contains-ienumerablestring-keywords)
+* [Contains (**params string[]** _keywords_)](#contains-params-string-keywords)
+* [Contains (**IEnumerable\<char\>** _keychars_)](#contains-ienumerablechar-keychars)
+* [Contains (**params char[]** _keychars_)](#contains-params-char-keychars)
+* [Contains (**StringComparison** _comparison_, **IEnumerable\<string\>** _keywords_)](#contains-stringcomparison-comparison-ienumerablestring-keywords)
+* [Contains (**StringComparison** _comparison_, **params string[]** _keywords_)](#contains-stringcomparison-comparison-params-string-keywords)
+* [Contains (**StringComparison** _comparison_, **IEnumerable\<char\>** _keychars_)](#contains-stringcomparison-comparison-ienumerablechar-keychars)
+* [Contains (**StringComparison** _comparison_, **params char[]** _keychars_)](#contains-stringcomparison-comparison-params-char-keychars)
 
 ***
 
-### Contains(IEnumerable<string> keywords)
+### Contains (**IEnumerable\<string\>** _keywords_) <a name="contains-ienumerablestring-keywords"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string.
 
 <br/>
 
-### Contains(params string[] keywords)
+### Contains (**params string[]** _keywords_) <a name="contains-params-string-keywords"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string.
@@ -27,14 +27,14 @@ _Introduced in version 1.1.0_
 
 <br/>
 
-### Contains(IEnumerable<char> keychars)
+### Contains (**IEnumerable\<char\>** _keychars_) <a name="contains-ienumerablechar-keychars"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
 
 <br/>
 
-### Contains(params char[] keychars)
+### Contains (**params char[]** _keychars_) <a name="contains-params-char-keychars"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
@@ -42,14 +42,14 @@ _Introduced in version 1.1.0_
 
 <br/>
 
-### Contains(StringComparison comparison, IEnumerable<string> keywords)
+### Contains (**StringComparison** _comparison_, **IEnumerable\<string\>** _keywords_) <a name="contains-stringcomparison-comparison-ienumerablestring-keywords"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string, using the specified comparison rules.
 
 <br/>
 
-### Contains(StringComparison comparison, params string[] keywords)
+### Contains (**StringComparison** _comparison_, **params string[]** _keywords_) <a name="contains-stringcomparison-comparison-params-string-keywords"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the strings in _keywords_ occur in this string, using the specified comparison rules.
@@ -57,14 +57,14 @@ _Introduced in version 1.1.0_
 
 <br/>
 
-### Contains(StringComparison comparison, IEnumerable<char> keychars)
+### Contains (**StringComparison** _comparison_, **IEnumerable\<char\>** _keychars_) <a name="contains-stringcomparison-comparison-ienumerablechar-keychars"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string.
 
 <br/>
 
-### Contains(StringComparison comparison, params char[] keychars)
+### Contains (**StringComparison** _comparison_, **params char[]** _keychars_) <a name="contains-stringcomparison-comparison-params-char-keychars"/>
 _Introduced in version 1.1.0_
 
 <br/>Returns a boolean indicating whether any of the characters in _keychars_ occur in this string, using the specified comparison rules.
