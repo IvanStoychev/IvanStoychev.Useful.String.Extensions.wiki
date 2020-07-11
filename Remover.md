@@ -18,7 +18,7 @@ This is a list of all methods in the "Remover" class.
 ***
 
 ### Remove (**IEnumerable\<string\>** _removeStrings_) <a name="remove-ienumerablestring-removestrings"/>
-_Introduced in version 1.1.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case.
 <br/>
@@ -37,7 +37,7 @@ _Introduced in version 1.0.0_
 <br/>
 
 ### Remove (**bool** _ignoreCase_, **IEnumerable\<string\>** _removeStrings_) <a name="remove-bool-ignorecase-ienumerablestring-removestrings"/>
-_Introduced in version 1.1.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through all members of _removeStrings_ and replaces any instances in the original string with the empty string, considering case if _ignoreCase_ is false.
 <br/>
@@ -77,41 +77,41 @@ _Introduced in version 1.0.0_
 <br/>
 
 ### TrimStart (**string** _trimString_) <a name="trimstart-string-trimstring"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, case sensetive.
 
 <br/>
 
 ### TrimStart (**string** _trimString_, **StringComparison** _stringComparison_) <a name="trimstart-string-trimstring-stringcomparison-stringcomparison"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, using the specified _stringComparison_ options.
 
 <br/>
 
 ### TrimStart (**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_) <a name="trimstart-string-trimstring-bool-ignorecase-cultureinfo-culture"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the start of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
 
 <br/>
 
 ### TrimEnd (**string** _trimString_) <a name="trimend-string-trimstring"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the end of the current string, case sensetive.
 
 <br/>
 
 ### TrimEnd (**string** _trimString_, **StringComparison** _stringComparison_) <a name="trimend-string-trimstring-stringcomparison-stringcomparison"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the end of the current string, using the specified _stringComparison_ options.
 
 <br/>
 
 ### TrimEnd (**string** _trimString_, **bool** _ignoreCase_, **CultureInfo** _culture_) <a name="trimend-string-trimstring-bool-ignorecase-cultureinfo-culture"/>
-_Introduced in version 1.2.0_
+_Introduced in version 1.0.0_
 
 <br/>Removes the specified _trimString_ from the end of the current string, considering case if _ignoreCase_ is false and using the specified _culture_ information for string comparison.
