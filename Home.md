@@ -4,8 +4,8 @@ Here you will find an index of all methods included in the library and a short e
 <br/>The methods are organized in the below classes for clarity, functionally this doesn't have an effect.
 
 * [Comparer methods](https://github.com/IvanStoychev/IvanStoychev.StringExtensions/wiki/Comparer)
-  * [Contains (**IEnumerable\<string\>** _keywords_)](#contains-ienumerablestring-keywords)
-  * [Contains (**params string[]** _keywords_)](#contains-params-string-keywords)
+  * [Contains (**IEnumerable\<string\>** _keywords_)](Comparer#contains-ienumerablestring-keywords)
+  * [Contains (**params string[]** _keywords_)](/Comparer#contains-params-string-keywords)
   * [Contains (**IEnumerable\<char\>** _keychars_)](#contains-ienumerablechar-keychars)
   * [Contains (**params char[]** _keychars_)](#contains-params-char-keychars)
   * [Contains (**StringComparison** _comparison_, **IEnumerable\<string\>** _keywords_)](#contains-stringcomparison-comparison-ienumerablestring-keywords)
