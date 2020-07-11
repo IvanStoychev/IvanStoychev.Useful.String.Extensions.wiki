@@ -9,7 +9,7 @@ This is a list of all methods in the "Replacer" class. The class isn't actually 
 ***
 
 ### Replace (**string** _newString_, **params string[]** _oldStrings_) <a name="replace-string-newstring-params-string-oldstrings"/>
-_Introduced in version 1.3.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_. Case sensetive.
 <br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", "one", "two", "three", "four", "and", "etc")`.
@@ -19,7 +19,7 @@ _Introduced in version 1.3.0_
 <br/>
 
 ### Replace (**bool** _ignoreCase_, **string** _newString_, **params string[]** _oldStrings_) <a name="replace-bool-ignorecase-string-newstring-params-string-oldstrings"/>
-_Introduced in version 1.3.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ array and replaces any occurrence of its members with _newString_, ignoring case if _ignoreCase_ is true.
 <br/>_oldStrings_ is specified with the [params](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/params) keyword to make it easy to call this method with a variable number of strings, like so `Replace("nine", "one", "two", "three", "four", "and", "etc")`.
@@ -29,7 +29,7 @@ _Introduced in version 1.3.0_
 <br/>
 
 ### Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_) <a name="replace-ienumerablestring-oldstrings-string-newstring"/>
-_Introduced in version 1.3.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_. Case sensetive.
 <br/>
@@ -38,7 +38,7 @@ _Introduced in version 1.3.0_
 <br/>
 
 ### Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_) <a name="replace-ienumerablestring-oldstrings-string-newstring-bool-ignorecase"/>
-_Introduced in version 1.3.0_
+_Introduced in version 1.0.0_
 
 <br/>Iterates through the _oldStrings_ collection and replaces any occurrence of its members with _newString_, considering case if _ignoreCase_ is false.
 <br/>
