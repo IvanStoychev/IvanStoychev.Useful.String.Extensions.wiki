@@ -36,6 +36,6 @@ Here you will find an index of all methods included in the library and a short e
   * [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_)](Replacer#replace-ienumerablestring-oldstrings-string-newstring)
   * [Replace (**IEnumerable\<string\>** _oldStrings_, **string** _newString_, **bool** _ignoreCase_)](Replacer#replace-ienumerablestring-oldstrings-string-newstring-bool-ignorecase)
 * [Selector methods](https://github.com/IvanStoychev/IvanStoychev.StringExtensions/wiki/Selector)
-  * [Substring (**string** _startString_, **string** _endString_, **StringInclusionOptions** _stringInclusionOptions_)](#substringstart-string-endstring-bool-inclusive-=-false-stringcomparison-stringcomparison-=-stringcomparison.currentculture)
+  * [Substring (**string** _startString_, **string** _endString_, **StringInclusionOptions** _stringInclusionOptions_)](Selector#substringstart-string-endstring-bool-inclusive-=-false-stringcomparison-stringcomparison-=-stringcomparison.currentculture)
   * [Substring (**string** _startString_, **bool** _inclusive_)](Selector#substring-string-startstring-bool-inclusive)
   * [Substring (**string** _startString_, **int** _length_, **bool** _inclusive_)](Selector#substring-string-startstring-int-length-bool-inclusive)
